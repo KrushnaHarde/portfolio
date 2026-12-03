@@ -3,43 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Krushna Harde | Portfolio</title>
+    <title>Krushna Harde | Backend &amp; Distributed Systems</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <meta name="description" content="Personal portfolio of Krushna Harde — Computer Engineering student at PICT Pune & Backend Engineering Intern at Platform9, specializing in Java, Go, Spring Boot, Kubernetes, Redis, Kafka, and High-Concurrency Systems.">
+    <meta name="description" content="Personal portfolio of Krushna Harde — Computer Engineering student at PICT Pune & Engineering Intern at Platform9, specializing in Java, Go, Spring Boot, Kubernetes, Redis, Kafka, and High-Concurrency Systems.">
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
     <!-- Header / Navigation -->
     <header>
         <div class="nav-container">
             <a href="index.html" class="brand">
-                <div class="avatar-circle">KH</div>
+                <div class="avatar-circle" aria-hidden="true">KH</div>
                 <div class="brand-info">
-                    <h1>Krushna Harde</h1>
-                    <div class="tagline">Backend & Distributed Systems</div>
+                    <div class="brand-title">Krushna Harde</div>
+                    <div class="tagline">Backend &amp; Distributed Systems</div>
                 </div>
             </a>
-            <nav>
-                <a href="index.html" class="active">Home</a>
+
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                    <line x1="4" y1="7" x2="20" y2="7"></line>
+                    <line x1="4" y1="12" x2="20" y2="12"></line>
+                    <line x1="4" y1="17" x2="20" y2="17"></line>
+                </svg>
+            </button>
+
+            <nav id="primary-nav" aria-label="Primary">
+                <a href="index.html" class="active" aria-current="page">Home</a>
                 <a href="projects.html">Projects</a>
                 <a href="about.html">About</a>
                 <a href="contact.html">Contact</a>
-                <a href="resume.pdf" class="btn-resume" download>Resume PDF</a>
+                <a href="resume.pdf" class="btn-resume" download>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                    Resume PDF
+                </a>
             </nav>
         </div>
     </header>
 
     <!-- Main Content -->
-    <main>
-        <!-- Personal Introduction Hero -->
+    <main id="main-content">
+        <!-- Hero Section -->
         <section class="hero-personal">
             <div class="status-pill">
-                <span class="status-dot"></span>
+                <span class="status-dot" aria-hidden="true"></span>
                 <span>Engineering Intern @ Platform9 Systems (PCD-K)</span>
             </div>
-            <h2 class="hero-greeting">Hey, I'm <span class="highlight-amber">Krushna Harde</span></h2>
-            <div class="hero-subtitle">Backend & Distributed Systems Engineer | Competitive Programmer</div>
-            
+
+            <h1 class="hero-greeting">Hey, I'm <span class="highlight-amber">Krushna Harde</span></h1>
+
+            <div class="hero-subtitle">
+                <span>Backend &amp; Distributed Systems Engineer</span>
+                <span class="divider" aria-hidden="true">•</span>
+                <span>Competitive Programmer</span>
+            </div>
+
             <p class="hero-bio">
                 I am a Computer Engineering student at <strong>PICT, Pune</strong> and currently an <strong>Engineering Intern at Platform9 Systems</strong>, where I work on managed Kubernetes control plane architecture (PCD-K).
             </p>
@@ -47,18 +72,64 @@
                 My engineering focus revolves around building high-concurrency backend services, event-driven microservices, and solving complex algorithmic challenges. I work heavily with <strong>Java, Go, Spring Boot, Redis, Kafka, PostgreSQL, MongoDB, and Kubernetes</strong>.
             </p>
 
+            <!-- Primary & Secondary CTAs -->
+            <div class="hero-actions">
+                <a href="projects.html" class="btn-primary">
+                    Explore Systems &amp; Projects
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </a>
+                <a href="contact.html" class="btn-secondary">Get in Touch</a>
+                <button type="button" class="social-btn" data-copy="hardekrushna88@gmail.com" aria-label="Copy email address hardekrushna88@gmail.com">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    Copy Email
+                </button>
+            </div>
+
             <!-- Social Links -->
-            <div class="social-buttons">
-                <a href="https://github.com/KrushnaHarde" target="_blank" rel="noopener" class="social-btn">GitHub ↗</a>
-                <a href="https://www.linkedin.com/in/krushna-harde" target="_blank" rel="noopener" class="social-btn">LinkedIn ↗</a>
-                <a href="https://leetcode.com/u/krushna_88" target="_blank" rel="noopener" class="social-btn">LeetCode ↗</a>
-                <a href="https://www.codechef.com/users/hardekrushna" target="_blank" rel="noopener" class="social-btn">CodeChef ↗</a>
-                <a href="mailto:hardekrushna88@gmail.com" class="social-btn">Email ✉</a>
+            <div class="social-buttons" aria-label="Social profiles">
+                <a href="https://github.com/KrushnaHarde" target="_blank" rel="noopener noreferrer" class="social-btn">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+                    </svg>
+                    GitHub ↗
+                </a>
+                <a href="https://www.linkedin.com/in/krushna-harde" target="_blank" rel="noopener noreferrer" class="social-btn">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                    </svg>
+                    LinkedIn ↗
+                </a>
+                <a href="https://leetcode.com/u/krushna_88" target="_blank" rel="noopener noreferrer" class="social-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="16 18 22 12 16 6"></polyline>
+                        <polyline points="8 6 2 12 8 18"></polyline>
+                    </svg>
+                    LeetCode ↗
+                </a>
+                <a href="https://www.codechef.com/users/hardekrushna" target="_blank" rel="noopener noreferrer" class="social-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                    CodeChef ↗
+                </a>
+                <a href="mailto:hardekrushna88@gmail.com" class="social-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    Email
+                </a>
             </div>
         </section>
 
         <!-- Highlights & Stats -->
-        <section>
+        <section aria-label="Key highlights">
             <div class="stats-container">
                 <div class="stat-box">
                     <div class="stat-val">9.27 / 10</div>
@@ -74,79 +145,98 @@
                 </div>
                 <div class="stat-box">
                     <div class="stat-val">5,000 RPS</div>
-                    <div class="stat-desc">FlashSale Engine Throughput</div>
+                    <div class="stat-desc">FlashFlow Throughput</div>
                 </div>
             </div>
         </section>
 
         <!-- Work Experience -->
-        <section>
+        <section class="reveal">
             <h2 class="section-title">Where I've Worked</h2>
-            
-            <!-- Platform9 -->
-            <div class="card-item">
-                <div class="card-header">
-                    <div>
-                        <span class="card-title">Engineering Intern</span> — <span class="highlight-amber">Platform9 Systems</span>
-                    </div>
-                    <span class="card-date">Aug. 2026 -- Present</span>
-                </div>
-                <div class="card-subtitle">Private Cloud Director -- Kubernetes (PCD-K)</div>
-                <ul class="bullet-list">
-                    <li>Learning the architecture of Platform9's managed Kubernetes platform (<strong>KAAPI</strong>, <strong>CCP</strong>, <strong>HCP</strong>, <strong>Barista</strong>).</li>
-                    <li>Analyzing control-plane interactions and orchestrations involved in cluster provisioning and lifecycle management.</li>
-                </ul>
-                <div class="tag-group">
-                    <span class="tag amber">Kubernetes</span>
-                    <span class="tag amber">Go</span>
-                    <span class="tag">Control Plane</span>
-                    <span class="tag">KAAPI</span>
-                    <span class="tag">CCP/HCP</span>
-                </div>
-            </div>
 
-            <!-- Tenancy Passport -->
-            <div class="card-item">
-                <div class="card-header">
-                    <div>
-                        <span class="card-title">Backend Developer Intern</span> — <span class="highlight-amber">Tenancy Passport</span>
+            <div class="timeline">
+                <!-- Platform9 -->
+                <article class="card-item timeline-item">
+                    <span class="timeline-dot timeline-dot--current" aria-hidden="true"></span>
+                    <div class="card-header">
+                        <div class="card-title">
+                            Engineering Intern — <span class="highlight-amber">Platform9 Systems</span>
+                        </div>
+                        <span class="card-date card-date--live">Aug 2026 – Present</span>
                     </div>
-                    <span class="card-date">Jan. 2026 -- Aug. 2026</span>
-                </div>
-                <div class="card-subtitle">Spring Boot, MongoDB, Microservices</div>
-                <ul class="bullet-list">
-                    <li>Optimized <strong>Typesense</strong> search latency by <strong>83%</strong> using <strong>RBAC</strong> pre-filtering, eliminating application-layer filtering overhead.</li>
-                    <li>Built an automated tenancy renewal engine using <strong>Spring Boot</strong>, <strong>MongoDB compound indexes</strong>, and <strong>Spring Scheduler</strong> for transactional lease rollovers.</li>
-                    <li>Designed an event-driven invoice notification pipeline with asynchronous retry scheduling and distributed locking; optimized microservice communication with <strong>bulk APIs</strong> to eliminate gateway timeouts.</li>
-                </ul>
-                <div class="tag-group">
-                    <span class="tag amber">Spring Boot</span>
-                    <span class="tag">MongoDB</span>
-                    <span class="tag">Typesense</span>
-                    <span class="tag">Microservices</span>
-                    <span class="tag">Spring Scheduler</span>
-                </div>
+                    <div class="card-subtitle">Private Cloud Director – Kubernetes (PCD-K)</div>
+                    <ul class="bullet-list">
+                        <li>Learning the architecture of Platform9's managed Kubernetes platform (<strong>KAAPI</strong>, <strong>CCP</strong>, <strong>HCP</strong>, <strong>Barista</strong>).</li>
+                        <li>Analyzing control-plane interactions and orchestrations involved in cluster provisioning and lifecycle management.</li>
+                    </ul>
+                    <div class="tag-group">
+                        <span class="tag amber">Kubernetes</span>
+                        <span class="tag amber">Go</span>
+                        <span class="tag">Control Plane</span>
+                        <span class="tag">KAAPI</span>
+                        <span class="tag">CCP/HCP</span>
+                    </div>
+                </article>
+
+                <!-- Tenancy Passport -->
+                <article class="card-item timeline-item">
+                    <span class="timeline-dot" aria-hidden="true"></span>
+                    <div class="card-header">
+                        <div class="card-title">
+                            Backend Developer Intern — <span class="highlight-amber">Tenancy Passport</span>
+                        </div>
+                        <span class="card-date">Jan 2026 – Aug 2026</span>
+                    </div>
+                    <div class="card-subtitle">Spring Boot, MongoDB, Microservices</div>
+                    <ul class="bullet-list">
+                        <li>Optimized <strong>Typesense</strong> search latency by <strong>83%</strong> using <strong>RBAC</strong> pre-filtering, eliminating application-layer filtering overhead.</li>
+                        <li>Built an automated tenancy renewal engine using <strong>Spring Boot</strong>, <strong>MongoDB compound indexes</strong>, and <strong>Spring Scheduler</strong> for transactional lease rollovers.</li>
+                        <li>Designed an event-driven invoice notification pipeline with asynchronous retry scheduling and distributed locking; optimized microservice communication with <strong>bulk APIs</strong> to eliminate gateway timeouts.</li>
+                    </ul>
+                    <div class="tag-group">
+                        <span class="tag amber">Spring Boot</span>
+                        <span class="tag">MongoDB</span>
+                        <span class="tag">Typesense</span>
+                        <span class="tag">Microservices</span>
+                        <span class="tag">Spring Scheduler</span>
+                    </div>
+                </article>
             </div>
         </section>
 
         <!-- Selected Projects -->
-        <section>
-            <h2 class="section-title">Featured Systems & Projects</h2>
+        <section class="reveal">
+            <div class="section-header-row">
+                <h2 class="section-title">Featured Systems &amp; Projects</h2>
+                <a href="projects.html" class="section-link">Architecture Breakdown →</a>
+            </div>
 
             <!-- FlashFlow -->
-            <div class="card-item">
+            <article class="card-item">
                 <div class="card-header">
-                    <div class="card-title">FlashFlow — High-Concurrency Flash Sale Engine</div>
-                    <div class="social-buttons" style="margin-top:0;">
-                        <a href="https://github.com/KrushnaHarde/flashflow" target="_blank" rel="noopener" class="social-btn" style="padding:0.25rem 0.6rem; font-size:0.8rem;">GitHub ↗</a>
+                    <h3 class="card-title">FlashFlow — High-Concurrency Flash Sale Engine</h3>
+                    <div class="social-buttons social-buttons--inline">
+                        <a href="https://github.com/KrushnaHarde/flashflow" target="_blank" rel="noopener noreferrer" class="social-btn social-btn--sm">GitHub ↗</a>
                     </div>
                 </div>
 
-                <div class="tag-group" style="margin-top: 0; margin-bottom: 0.85rem;">
-                    <span class="tag amber">10,000+ Concurrent Requests</span>
-                    <span class="tag emerald">5,000 RPS</span>
-                    <span class="tag amber">p95: 384 ms</span>
-                    <span class="tag emerald">0% Error Rate</span>
+                <div class="metrics-strip" aria-label="FlashFlow benchmark metrics">
+                    <div class="metric-cell">
+                        <span class="metric-value amber">10,000+</span>
+                        <span class="metric-label">Concurrent Requests</span>
+                    </div>
+                    <div class="metric-cell">
+                        <span class="metric-value emerald">5,000 RPS</span>
+                        <span class="metric-label">Sustained Throughput</span>
+                    </div>
+                    <div class="metric-cell">
+                        <span class="metric-value amber">384 ms</span>
+                        <span class="metric-label">p95 Latency</span>
+                    </div>
+                    <div class="metric-cell">
+                        <span class="metric-value emerald">0%</span>
+                        <span class="metric-label">k6 Error Rate</span>
+                    </div>
                 </div>
 
                 <ul class="bullet-list">
@@ -164,22 +254,31 @@
                     <span class="tag">PostgreSQL</span>
                     <span class="tag">k6</span>
                 </div>
-            </div>
+            </article>
 
             <!-- ChatNexus -->
-            <div class="card-item">
+            <article class="card-item">
                 <div class="card-header">
-                    <div class="card-title">ChatNexus — Real-Time Chat Platform</div>
-                    <div class="social-buttons" style="margin-top:0;">
-                        <a href="https://chat-nexus-frontend-two.vercel.app/" target="_blank" rel="noopener" class="social-btn" style="padding:0.25rem 0.6rem; font-size:0.8rem;">Live App ↗</a>
-                        <a href="https://github.com/KrushnaHarde/ChatNexus" target="_blank" rel="noopener" class="social-btn" style="padding:0.25rem 0.6rem; font-size:0.8rem;">GitHub ↗</a>
+                    <h3 class="card-title">ChatNexus — Real-Time Chat Platform</h3>
+                    <div class="social-buttons social-buttons--inline">
+                        <a href="https://chat-nexus-frontend-two.vercel.app/" target="_blank" rel="noopener noreferrer" class="social-btn social-btn--sm">Live App ↗</a>
+                        <a href="https://github.com/KrushnaHarde/ChatNexus" target="_blank" rel="noopener noreferrer" class="social-btn social-btn--sm">GitHub ↗</a>
                     </div>
                 </div>
 
-                <div class="tag-group" style="margin-top: 0; margin-bottom: 0.85rem;">
-                    <span class="tag emerald">Live Deployment</span>
-                    <span class="tag amber">STOMP/WebSocket</span>
-                    <span class="tag violet">JWT Authentication</span>
+                <div class="metrics-strip" aria-label="ChatNexus highlights">
+                    <div class="metric-cell">
+                        <span class="metric-value emerald">Live</span>
+                        <span class="metric-label">Production Deployment</span>
+                    </div>
+                    <div class="metric-cell">
+                        <span class="metric-value amber">STOMP / WS</span>
+                        <span class="metric-label">Bidirectional Messaging</span>
+                    </div>
+                    <div class="metric-cell">
+                        <span class="metric-value violet">JWT</span>
+                        <span class="metric-label">Handshake Security</span>
+                    </div>
                 </div>
 
                 <ul class="bullet-list">
@@ -195,45 +294,45 @@
                     <span class="tag">Cloudinary</span>
                     <span class="tag">Swagger</span>
                 </div>
-            </div>
+            </article>
         </section>
 
         <!-- Competitive Programming Matrix -->
-        <section>
-            <h2 class="section-title">Competitive Programming & Contests</h2>
+        <section class="reveal">
+            <h2 class="section-title">Competitive Programming &amp; Contests</h2>
             <div class="cp-matrix">
-                <div class="cp-box">
+                <a href="https://leetcode.com/u/krushna_88" target="_blank" rel="noopener noreferrer" class="cp-box">
                     <div class="cp-head">
-                        <span class="cp-name">LeetCode</span>
+                        <span class="cp-name">LeetCode <span class="cp-ext" aria-hidden="true">↗</span></span>
                         <span class="cp-score">1964</span>
                     </div>
                     <div class="cp-detail">
                         <strong class="highlight-amber">Top 2.9% Globally</strong><br>
-                        1700+ Problems Solved | 160+ Contests
+                        1700+ Problems Solved · 160+ Contests
                     </div>
-                </div>
+                </a>
 
-                <div class="cp-box">
+                <a href="https://www.codechef.com/users/hardekrushna" target="_blank" rel="noopener noreferrer" class="cp-box">
                     <div class="cp-head">
-                        <span class="cp-name">CodeChef</span>
+                        <span class="cp-name">CodeChef <span class="cp-ext" aria-hidden="true">↗</span></span>
                         <span class="cp-score">1684</span>
                     </div>
                     <div class="cp-detail">
                         <strong class="highlight-emerald">3-Star Rating</strong><br>
                         Active Competitive Programmer
                     </div>
-                </div>
+                </a>
 
-                <div class="cp-box">
+                <a href="https://codeforces.com/profile/thisIsMeKjh" target="_blank" rel="noopener noreferrer" class="cp-box">
                     <div class="cp-head">
-                        <span class="cp-name">Codeforces</span>
+                        <span class="cp-name">Codeforces <span class="cp-ext" aria-hidden="true">↗</span></span>
                         <span class="cp-score">1252</span>
                     </div>
                     <div class="cp-detail">
                         Max Rating: 1252<br>
                         Contest Participant
                     </div>
-                </div>
+                </a>
 
                 <div class="cp-box">
                     <div class="cp-head">
@@ -249,7 +348,7 @@
         </section>
 
         <!-- Technical Skills Matrix -->
-        <section>
+        <section class="reveal">
             <h2 class="section-title">Technical Skills</h2>
             <div class="skills-container">
                 <div class="skill-box">
@@ -264,7 +363,7 @@
                 </div>
 
                 <div class="skill-box">
-                    <h3>Backend & Systems</h3>
+                    <h3>Backend &amp; Systems</h3>
                     <div class="tag-group">
                         <span class="tag amber">Spring Boot</span>
                         <span class="tag">Spring Security</span>
@@ -276,7 +375,7 @@
                 </div>
 
                 <div class="skill-box">
-                    <h3>Databases & Caching</h3>
+                    <h3>Databases &amp; Caching</h3>
                     <div class="tag-group">
                         <span class="tag amber">PostgreSQL</span>
                         <span class="tag amber">Redis</span>
@@ -286,7 +385,7 @@
                 </div>
 
                 <div class="skill-box">
-                    <h3>Infrastructure & DevOps</h3>
+                    <h3>Infrastructure &amp; DevOps</h3>
                     <div class="tag-group">
                         <span class="tag amber">Kubernetes</span>
                         <span class="tag amber">Docker</span>
@@ -302,14 +401,15 @@
         </section>
 
         <!-- Personal Callout -->
-        <section>
+        <section class="reveal">
             <div class="personal-callout">
-                <h2>Let's Connect & Build</h2>
+                <h2>Let's Connect &amp; Build</h2>
                 <p>I'm always open to discussing backend engineering, distributed systems architectures, open-source projects, or new opportunities.</p>
-                <div class="social-buttons" style="justify-content: center;">
-                    <a href="mailto:hardekrushna88@gmail.com" class="social-btn">hardekrushna88@gmail.com ✉</a>
-                    <a href="https://www.linkedin.com/in/krushna-harde" target="_blank" rel="noopener" class="social-btn">LinkedIn ↗</a>
-                    <a href="https://github.com/KrushnaHarde" target="_blank" rel="noopener" class="social-btn">GitHub ↗</a>
+                <div class="social-buttons social-buttons--centered">
+                    <a href="mailto:hardekrushna88@gmail.com" class="btn-primary">hardekrushna88@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/krushna-harde" target="_blank" rel="noopener noreferrer" class="social-btn">LinkedIn ↗</a>
+                    <a href="https://github.com/KrushnaHarde" target="_blank" rel="noopener noreferrer" class="social-btn">GitHub ↗</a>
+                    <a href="contact.html" class="social-btn">Contact Page →</a>
                 </div>
             </div>
         </section>
@@ -318,7 +418,12 @@
     <!-- Footer -->
     <footer>
         <div>© 2026 Krushna Harde</div>
-        <div>Built with Go, Java & Clean System Design</div>
+        <div class="footer-links">
+            <a href="projects.html">Projects</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="resume.pdf" download>Resume</a>
+        </div>
     </footer>
 </body>
 </html>

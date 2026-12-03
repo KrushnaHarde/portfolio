@@ -7,88 +7,163 @@
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <meta name="description" content="Contact Krushna Harde — Email, LinkedIn, GitHub, LeetCode, CodeChef, and Codeforces links.">
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
     <!-- Header / Navigation -->
     <header>
         <div class="nav-container">
             <a href="index.html" class="brand">
-                <div class="avatar-circle">KH</div>
+                <div class="avatar-circle" aria-hidden="true">KH</div>
                 <div class="brand-info">
-                    <h1>Krushna Harde</h1>
-                    <div class="tagline">Backend & Distributed Systems</div>
+                    <div class="brand-title">Krushna Harde</div>
+                    <div class="tagline">Backend &amp; Distributed Systems</div>
                 </div>
             </a>
-            <nav>
+
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                    <line x1="4" y1="7" x2="20" y2="7"></line>
+                    <line x1="4" y1="12" x2="20" y2="12"></line>
+                    <line x1="4" y1="17" x2="20" y2="17"></line>
+                </svg>
+            </button>
+
+            <nav id="primary-nav" aria-label="Primary">
                 <a href="index.html">Home</a>
                 <a href="projects.html">Projects</a>
                 <a href="about.html">About</a>
-                <a href="contact.html" class="active">Contact</a>
-                <a href="resume.pdf" class="btn-resume" download>Resume PDF</a>
+                <a href="contact.html" class="active" aria-current="page">Contact</a>
+                <a href="resume.pdf" class="btn-resume" download>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                    Resume PDF
+                </a>
             </nav>
         </div>
     </header>
 
     <!-- Main Content -->
-    <main>
+    <main id="main-content">
         <section>
-            <h2 class="section-title">Get In Touch</h2>
-            <p style="font-size: 1.05rem; color: var(--text-secondary); margin-bottom: 2rem;">
+            <div class="page-eyebrow">Reach Out</div>
+            <h1 class="page-title">Get In Touch</h1>
+            <p class="lead-text">
                 Whether you want to discuss backend engineering, Kubernetes control planes, system architectures, competitive programming, or prospective engineering roles, feel free to reach out!
             </p>
 
-            <div class="skills-container" style="margin-bottom: 2.5rem;">
+            <div class="contact-grid">
+                <!-- Direct Details -->
                 <div class="skill-box">
                     <h3>Direct Contact</h3>
-                    <p style="margin-bottom: 0.6rem; color: var(--text-secondary);"><strong>Email:</strong> <a href="mailto:hardekrushna88@gmail.com" style="color: var(--accent-amber); text-decoration: none;">hardekrushna88@gmail.com</a></p>
-                    <p style="margin-bottom: 0.6rem; color: var(--text-secondary);"><strong>Phone:</strong> <a href="tel:+918888986336" style="color: var(--text-primary); text-decoration: none;">+91-8888986336</a></p>
-                    <p style="color: var(--text-secondary);"><strong>Location:</strong> Pune / Nashik, Maharashtra, India</p>
+
+                    <div class="contact-row">
+                        <div class="contact-meta">
+                            <div class="contact-label">Email</div>
+                            <a href="mailto:hardekrushna88@gmail.com" class="contact-value highlight-amber">hardekrushna88@gmail.com</a>
+                        </div>
+                        <button type="button" class="copy-btn" data-copy="hardekrushna88@gmail.com" aria-label="Copy email address">Copy</button>
+                    </div>
+
+                    <div class="contact-row">
+                        <div class="contact-meta">
+                            <div class="contact-label">Phone</div>
+                            <a href="tel:+918888986336" class="contact-value">+91-8888986336</a>
+                        </div>
+                        <button type="button" class="copy-btn" data-copy="+918888986336" aria-label="Copy phone number">Copy</button>
+                    </div>
+
+                    <div class="contact-row">
+                        <div class="contact-meta">
+                            <div class="contact-label">Location</div>
+                            <div class="contact-value">Pune / Nashik, Maharashtra, India</div>
+                        </div>
+                    </div>
+
+                    <h3 class="skill-box__section-label">Social Profiles</h3>
+                    <div class="social-buttons">
+                        <a href="https://www.linkedin.com/in/krushna-harde" target="_blank" rel="noopener noreferrer" class="social-btn">LinkedIn ↗</a>
+                        <a href="https://github.com/KrushnaHarde" target="_blank" rel="noopener noreferrer" class="social-btn">GitHub ↗</a>
+                    </div>
                 </div>
 
+                <!-- Quick Email Composer -->
                 <div class="skill-box">
-                    <h3>Social Profiles</h3>
-                    <div class="social-buttons" style="margin-top: 0.5rem;">
-                        <a href="https://www.linkedin.com/in/krushna-harde" target="_blank" rel="noopener" class="social-btn">LinkedIn ↗</a>
-                        <a href="https://github.com/KrushnaHarde" target="_blank" rel="noopener" class="social-btn">GitHub ↗</a>
-                    </div>
+                    <h3>Quick Message</h3>
+                    <form id="contact-composer" class="form-stack">
+                        <div>
+                            <div class="form-label">Topic</div>
+                            <div class="topic-chips" role="group" aria-label="Message topic presets">
+                                <button type="button" class="topic-chip active" data-subject="Backend / SDE Opportunity">Backend / SDE Role</button>
+                                <button type="button" class="topic-chip" data-subject="Distributed Systems & Architecture">Systems Discussion</button>
+                                <button type="button" class="topic-chip" data-subject="Project Collaboration">Collaboration</button>
+                                <button type="button" class="topic-chip" data-subject="Hello Krushna">General</button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="form-label" for="composer-subject">Subject</label>
+                            <input id="composer-subject" class="form-input" type="text" value="Backend / SDE Opportunity" required>
+                        </div>
+
+                        <div>
+                            <label class="form-label" for="composer-message">Message</label>
+                            <textarea id="composer-message" class="form-textarea" placeholder="Write a quick note — this opens your default email client pre-filled."></textarea>
+                        </div>
+
+                        <div>
+                            <button type="submit" class="btn-primary">
+                                Open in Email Client
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
                 </div>
             </div>
 
             <!-- Competitive Programming Box Matrix -->
-            <h3 style="margin-bottom: 1rem; color: var(--text-primary);">Competitive Programming Profiles</h3>
+            <h2 class="section-title">Competitive Programming Profiles</h2>
             <div class="cp-matrix">
-                <div class="cp-box">
+                <a href="https://leetcode.com/u/krushna_88" target="_blank" rel="noopener noreferrer" class="cp-box">
                     <div class="cp-head">
-                        <span class="cp-name">LeetCode</span>
-                        <a href="https://leetcode.com/u/krushna_88" target="_blank" rel="noopener" class="cp-score" style="font-size: 0.9rem; text-decoration: none;">krushna_88 ↗</a>
+                        <span class="cp-name">LeetCode <span class="cp-ext" aria-hidden="true">↗</span></span>
+                        <span class="cp-handle">krushna_88</span>
                     </div>
                     <div class="cp-detail">
                         Rating: <strong class="highlight-amber">1964</strong> (Top 2.9%)<br>
-                        1700+ Solved | 160+ Contests
+                        1700+ Solved · 160+ Contests
                     </div>
-                </div>
+                </a>
 
-                <div class="cp-box">
+                <a href="https://www.codechef.com/users/hardekrushna" target="_blank" rel="noopener noreferrer" class="cp-box">
                     <div class="cp-head">
-                        <span class="cp-name">CodeChef</span>
-                        <a href="https://www.codechef.com/users/hardekrushna" target="_blank" rel="noopener" class="cp-score" style="font-size: 0.9rem; text-decoration: none;">hardekrushna ↗</a>
+                        <span class="cp-name">CodeChef <span class="cp-ext" aria-hidden="true">↗</span></span>
+                        <span class="cp-handle">hardekrushna</span>
                     </div>
                     <div class="cp-detail">
                         Rating: <strong class="highlight-emerald">1684</strong> (3-Star)<br>
                         Active Competitive Programmer
                     </div>
-                </div>
+                </a>
 
-                <div class="cp-box">
+                <a href="https://codeforces.com/profile/thisIsMeKjh" target="_blank" rel="noopener noreferrer" class="cp-box">
                     <div class="cp-head">
-                        <span class="cp-name">Codeforces</span>
-                        <a href="https://codeforces.com/profile/thisIsMeKjh" target="_blank" rel="noopener" class="cp-score" style="font-size: 0.9rem; text-decoration: none;">thisIsMeKjh ↗</a>
+                        <span class="cp-name">Codeforces <span class="cp-ext" aria-hidden="true">↗</span></span>
+                        <span class="cp-handle">thisIsMeKjh</span>
                     </div>
                     <div class="cp-detail">
                         Rating: <strong>1252</strong><br>
                         Contest Participant
                     </div>
-                </div>
+                </a>
             </div>
         </section>
     </main>
@@ -96,7 +171,11 @@
     <!-- Footer -->
     <footer>
         <div>© 2026 Krushna Harde</div>
-        <div><a href="index.html">← Back to Home</a></div>
+        <div class="footer-links">
+            <a href="index.html">← Back to Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="about.html">About</a>
+        </div>
     </footer>
 </body>
 </html>
